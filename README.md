@@ -1,36 +1,27 @@
 # Termux AI App Documentation
 
-This directory contains comprehensive documentation for the UX/UI improvements made to the Termux AI app.
+Welcome to the Termux AI App documentation! This repository contains an enhanced fork of the official Termux app with integrated AI capabilities for Claude and Gemini.
 
-## Documentation Files
+## About Termux AI
 
-- `UX-UI-Improvements.md` - Complete overview of all UX/UI improvements
-- `Home.md` - Main documentation landing page
-- `Mobile-Gestures-Guide.md` - Detailed guide on mobile gesture interactions
-- `Accessibility-Features.md` - Information about accessibility enhancements
-- `Claude-Code-Setup.md` - Claude integration features and usage
-- `Architecture-Overview.md` - Technical architecture of the app
-- `Wiki-Setup-Instructions.md` - Instructions for setting up the GitHub Wiki
+Termux AI enhances the traditional terminal experience with AI-powered features:
 
-## GitHub Wiki Setup
+- **Claude Code Integration**: Direct integration with Anthropic's Claude Code CLI
+- **Gemini Integration**: Support for Google's Gemini AI models
+- **Mobile-Optimized UI**: Enhanced interface designed specifically for mobile devices
+- **Context-Aware Assistance**: AI understands your project context automatically
+- **Real-Time Command Suggestions**: Get intelligent command suggestions as you type
+- **Error Analysis**: AI-powered error diagnosis and solutions
 
-To transfer this documentation to the GitHub Wiki:
+## UX/UI Improvements
 
-1. Visit the wiki page at: https://github.com/thejaustin/termux-ai-app/wiki
-2. Follow the instructions in `Wiki-Setup-Instructions.md` to create wiki pages
-3. Copy content from these files to the respective wiki pages
+The app includes numerous UX/UI enhancements:
 
-Alternatively, you can use the documentation files directly from this `/docs` directory, which is also a valid approach for project documentation.
+- [UX/UI Improvements Overview](./UX-UI-Improvements.md)
+- [Mobile Gestures Guide](./Mobile-Gestures-Guide.md)
+- [Accessibility Features](./Accessibility-Features.md)
+- [Architecture Overview](./Architecture-Overview.md)
 
-## About the Improvements
+## Getting Started
 
-The UX/UI improvements focus on making the Termux AI app more mobile-optimized with:
-- Enhanced tab management
-- Improved Claude status indicators
-- Better accessibility features
-- Mobile-specific gesture controls
-- Quick settings panel
-- Shake detection functionality
-- Comprehensive help system
-
-All changes maintain the core functionality while improving the user experience.
+For setup instructions and usage guides, see the individual documentation pages linked above.
